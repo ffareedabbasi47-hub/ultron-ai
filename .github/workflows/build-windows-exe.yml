@@ -39,6 +39,10 @@ jobs:
             frontend/src-tauri -> target
             rust -> target
 
+      - name: Install unzip
+        shell: pwsh
+        run: choco install unzip -y --no-progress
+
       - name: Download Ollama sidecar
         shell: bash
         run: frontend/src-tauri/scripts/download-ollama.sh x86_64-pc-windows-msvc
